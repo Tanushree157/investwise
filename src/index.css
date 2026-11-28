@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+body {
+  background:
+    radial-gradient(600px circle at 95% 8%, rgba(52,211,153,0.18), transparent 60%),
+    radial-gradient(500px circle at 0% 35%, rgba(59,130,246,0.16), transparent 60%),
+    #0b1220;
+  background-attachment: fixed;
+}
+
+.grad-card {
+  border: 1.5px solid transparent;
+  border-radius: 16px;
+  background:
+    linear-gradient(#131d31, #131d31) padding-box,
+    linear-gradient(135deg, #34d399, #60a5fa, #f0abfc) border-box;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.grad-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 22px rgba(52,211,153,0.25);
+}
+.icon-tile {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+}
+.pill-glass {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+}
+.glass {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.12);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+}
+.glow-btn {
+  background: linear-gradient(90deg, #34d399, #6ee7b7);
+  box-shadow: 0 0 24px rgba(52,211,153,0.45);
+}
+
+main .bg-slate-800 {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+}
+main .bg-slate-700 {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+main input:focus,
+main select:focus {
+  outline: none;
+  border-color: #34d399;
+  box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.25);
+}
